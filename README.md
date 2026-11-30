@@ -86,3 +86,4 @@ The report includes:
 If NLTK reports that a resource is missing, run the download command again.
 
 If `PyPDF2.PdfReader` cannot read a PDF or returns no text, confirm that the file is text-based and not a scanned image.
+# Resume-Analyzer
